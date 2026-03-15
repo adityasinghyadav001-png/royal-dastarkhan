@@ -1,0 +1,882 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moti Mahal — Inventors of Butter Chicken | Luxury Mughlai Dining</title>
+  <meta name="description"
+    content="Moti Mahal, the legendary inventors of Butter Chicken. Experience royal Mughlai cuisine from Daryaganj, Old Delhi — now in Noida. Reserve your table today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-ornament">✦</span>
+      <span class="logo-text">Royal Dastarkhan</span>
+      <span class="logo-ornament">✦</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#dishes">Signature Dishes</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reservation">Reserve</a></li>
+    </ul>
+    <button class="nav-cta" id="nav-reserve-btn">Reserve a Table</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════ HERO SECTION ═══════════════ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <!-- Smoke / steam particles -->
+    <div class="steam-container" id="steam-container"></div>
+
+    <div class="hero-content" id="hero-content">
+      <p class="hero-pre-title" id="hero-pre-title">Est. 1947 &bull; Daryaganj, Old Delhi</p>
+      <div class="hero-divider-line" id="hero-divider-top"></div>
+      <div class="hero-title-3d-wrapper" id="hero-title-3d-wrapper">
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-title-line1">Moti</span>
+          <span class="hero-title-line2">Mahal</span>
+        </h1>
+      </div>
+      <div class="hero-divider-line" id="hero-divider-bottom"></div>
+      <p class="hero-tagline" id="hero-tagline">Where Every Plate Tells the Story of a Dynasty</p>
+      <p class="hero-sub-tagline" id="hero-sub-tagline">Authentic Mughal Cuisine · Royal Ambiance · Timeless Flavors</p>
+      <div class="hero-buttons" id="hero-buttons">
+        <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator" id="hero-scroll">
+      <span>Scroll to Discover</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT SECTION ═══════════════ -->
+  <section id="about">
+    <div class="about-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">Our Legacy</span>
+        <h2 class="section-title">A Royal Story</h2>
+        <div class="section-divider"><span>✦</span></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-lead">Born in the royal kitchens of Hyderabad, Royal Dastarkhan was founded with one sacred
+            mission — to preserve the lost art of Mughal gastronomy and present it with the grandeur it deserves.</p>
+          <p>Our recipes have been passed down through generations of royal khansamas (master chefs), each guarding the
+            secrets of slow-cooked dum biryani, charcoal-fired kebabs, and saffron-laced curries that once graced the
+            tables of Nizams.</p>
+          <p>Every ingredient is sourced from the finest farms — premium Basmati from the foothills of Himalayas,
+            saffron from Kashmir, and spices ground fresh in-house each morning. We do not merely serve food; we
+            orchestrate an experience that transports you to the royal courts of medieval India.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Years of Legacy</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="120">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Signature Dishes</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="50000">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Happy Guests</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-block reveal-right">
+          <div class="about-img-frame main-img">
+            <img src="dining_atmosphere_1773509591384.png" alt="Royal Dastarkhan dining room" loading="lazy" />
+            <div class="img-corner-tl"></div>
+            <div class="img-corner-br"></div>
+          </div>
+          <div class="about-img-frame accent-img">
+            <img src="gallery_food1_1773509607975.png" alt="Royal Thali platter" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Chef Section -->
+      <div class="chef-section reveal">
+        <div class="chef-image">
+          <img src="chef_photo_1773509567003.png" alt="Head Chef Rahim Khan" />
+          <div class="chef-badge">Executive Chef</div>
+        </div>
+        <div class="chef-info">
+          <span class="chef-pre">Meet the Maestro</span>
+          <h3 class="chef-name">Ustad Rahim Khan</h3>
+          <p class="chef-title">42 Years of Culinary Mastery</p>
+          <p class="chef-bio">Trained under the legendary khansamas of the Nizam's palace, Ustad Rahim Khan has spent
+            four decades perfecting the ancient Mughal recipes. His dum biryani has been awarded 'India's Best' three
+            times and his kakori kebabs are world-renowned. He leads our kitchen with the same devotion a calligrapher
+            brings to sacred manuscripts.</p>
+          <blockquote class="chef-quote">"Cooking is not a profession, it is an act of love. When you eat at my table,
+            you taste my soul."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SIGNATURE DISHES ═══════════════ -->
+  <section id="dishes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">Chef's Selection</span>
+        <h2 class="section-title">Signature Dishes</h2>
+        <div class="section-divider"><span>✦</span></div>
+      </div>
+
+      <div class="dishes-carousel-wrapper">
+        <div class="dishes-carousel" id="dishes-carousel">
+
+          <div class="dish-card" data-index="0">
+            <div class="dish-card-inner">
+              <div class="dish-img-wrap">
+                <img src="dish_biryani_1773509492988.png" alt="Hyderabadi Dum Biryani" />
+                <div class="dish-badge">Bestseller</div>
+                <div class="dish-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-num">5.0</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <span class="dish-category">Rice & Biryani</span>
+                <h3 class="dish-name">Hyderabadi Dum Biryani</h3>
+                <p class="dish-desc">Aged Basmati rice slow-cooked over dum with marinated meat, saffron, caramelized
+                  onions, and 22 secret spices sealed in a hand-kneaded dough crust.</p>
+                <div class="dish-footer">
+                  <span class="dish-price">₹ 680</span>
+                  <button class="dish-order-btn">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card" data-index="1">
+            <div class="dish-card-inner">
+              <div class="dish-img-wrap">
+                <img src="dish_kebab_1773509510088.png" alt="Kakori Seekh Kebab" />
+                <div class="dish-badge chef-special">Chef's Pride</div>
+                <div class="dish-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-num">4.9</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <span class="dish-category">Kebabs & Grills</span>
+                <h3 class="dish-name">Kakori Seekh Kebab</h3>
+                <p class="dish-desc">Melt-in-your-mouth minced lamb kebabs from the royal kitchens of Kakori, laced with
+                  raw papaya, ittar (rose essence), and pure ghee, charcoal-grilled to perfection.</p>
+                <div class="dish-footer">
+                  <span class="dish-price">₹ 560</span>
+                  <button class="dish-order-btn">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card" data-index="2">
+            <div class="dish-card-inner">
+              <div class="dish-img-wrap">
+                <img src="dish_paneer_tikka_1773509549049.png" alt="Shahi Paneer Tikka" />
+                <div class="dish-badge veg">Pure Veg</div>
+                <div class="dish-rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-num">4.8</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <span class="dish-category">Veg Delights</span>
+                <h3 class="dish-name">Shahi Paneer Tikka</h3>
+                <p class="dish-desc">Royal cottage cheese marinated in a blend of cashew cream, saffron, cardamom, and
+                  smoked spices, skewered and kissed by tandoor flames.</p>
+                <div class="dish-footer">
+                  <span class="dish-price">₹ 420</span>
+                  <button class="dish-order-btn">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card" data-index="3">
+            <div class="dish-card-inner">
+              <div class="dish-img-wrap">
+                <img src="dish_dal_makhani_1773509531352.png" alt="Dal Makhani" />
+                <div class="dish-badge veg">Pure Veg</div>
+                <div class="dish-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-num">4.9</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <span class="dish-category">Curries & Lentils</span>
+                <h3 class="dish-name">Ustad's Dal Makhani</h3>
+                <p class="dish-desc">Whole black lentils slow-simmered for 18 hours over a wood flame, enriched with
+                  Amul butter, fresh cream, and a whisper of smoked cumin — our most beloved recipe.</p>
+                <div class="dish-footer">
+                  <span class="dish-price">₹ 340</span>
+                  <button class="dish-order-btn">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dish-card" data-index="4">
+            <div class="dish-card-inner">
+              <div class="dish-img-wrap">
+                <img src="hero_bg_1773509474537.png" alt="Royal Feast Platter" />
+                <div class="dish-badge">Royal Special</div>
+                <div class="dish-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-num">5.0</span>
+                </div>
+              </div>
+              <div class="dish-info">
+                <span class="dish-category">Royal Thalis</span>
+                <h3 class="dish-name">Nizam's Grand Thali</h3>
+                <p class="dish-desc">A royal spread of 12 courses — biryani, three curries, kebabs, raita, achaar,
+                  papad, shahi tukda, and mukhwas, served on a traditional silver thaal.</p>
+                <div class="dish-footer">
+                  <span class="dish-price">₹ 1,200</span>
+                  <button class="dish-order-btn">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-btn prev" id="dish-prev" aria-label="Previous dish">&#8592;</button>
+        <button class="carousel-btn next" id="dish-next" aria-label="Next dish">&#8594;</button>
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MENU SECTION ═══════════════ -->
+  <section id="menu">
+    <div class="menu-bg-pattern"></div>
+    <div class="book-menu-scene" id="book-menu-scene">
+      <div class="book-scroll-hint" id="book-scroll-hint">
+        <span class="hint-icon">&#8597;</span>
+        <span class="hint-text">Scroll to turn pages</span>
+      </div>
+      <div class="book-wrapper" id="book-wrapper">
+        <div class="book" id="book">
+          <div class="book-cover front-cover" id="front-cover">
+            <div class="cover-inner">
+              <div class="cover-ornament-top">&#10022; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#10022;</div>
+              <p class="cover-pre">Est. 1947</p>
+              <h2 class="cover-title">Royal<br>Dastarkhan</h2>
+              <div class="cover-rule"></div>
+              <p class="cover-subtitle">The Royal Mughal Menu</p>
+              <div class="cover-ornament-bottom">&#10022; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#10022;</div>
+              <p class="cover-hint">&#8595; Scroll to open</p>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-0" data-spread="0">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter I</div>
+              <h3 class="page-title">Chef's<br>Specials</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_biryani_1773509492988.png" alt="Hyderabadi Dum Biryani"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Hyderabadi Dum Biryani</h4>
+                  <p class="page-dish-desc">Aged Basmati slow-cooked over dum with saffron &amp; 22 secret spices, sealed in dough crust.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 680</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">1</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">Chef's Pride</div>
+              <h3 class="page-title">Signature<br>Dish</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_kebab_1773509510088.png" alt="Kakori Seekh Kebab"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Kakori Seekh Kebab</h4>
+                  <p class="page-dish-desc">Melt-in-mouth minced lamb with rose essence, raw papaya &amp; pure ghee, charcoal-grilled.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 560</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">2</div>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-1" data-spread="1">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter II</div>
+              <h3 class="page-title">Garden of<br>Nawabs</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_paneer_tikka_1773509549049.png" alt="Shahi Paneer Tikka"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Shahi Paneer Tikka</h4>
+                  <p class="page-dish-desc">Royal cottage cheese in saffron-cashew marinade, kissed by tandoor flames with bell peppers.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 420</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+                </div>
+              </div>
+              <div class="page-number">3</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">Pure Vegetarian</div>
+              <h3 class="page-title">Veg<br>Delights</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_dal_makhani_1773509531352.png" alt="Dal Makhani"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Ustad's Dal Makhani</h4>
+                  <p class="page-dish-desc">Whole black lentils slow-simmered 18 hours with Amul butter, fresh cream, smoked cumin.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 340</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">4</div>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-2" data-spread="2">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter III</div>
+              <h3 class="page-title">Mughal<br>Meats</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="hero_bg_1773509474537.png" alt="Butter Chicken"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Moti Mahal Butter Chicken</h4>
+                  <p class="page-dish-desc">The original 1947 recipe — tandoori chicken in a smoky tomato-cream sauce, born in Old Delhi.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 420</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">5</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">Royal Braised</div>
+              <h3 class="page-title">Slow-Cooked<br>Treasures</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="gallery_food1_1773509607975.png" alt="Nihari Gosht"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Nihari Gosht</h4>
+                  <p class="page-dish-desc">Slow-braised lamb shank in bone marrow broth with whole spices — a Mughal treasure.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 520</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">6</div>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-3" data-spread="3">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter IV</div>
+              <h3 class="page-title">Biryani<br>Chronicles</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_biryani_1773509492988.png" alt="Mutton Dum Biryani"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Mutton Dum Biryani</h4>
+                  <p class="page-dish-desc">Marinated mutton sealed under a hand-kneaded dough crust, steamed over slow fire for 3 hours.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 680</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">7</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">Coastal &amp; Awadhi</div>
+              <h3 class="page-title">Rice &amp; Dum</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="gallery_kitchen_1773509629142.png" alt="Prawn Biryani"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Prawn Biryani</h4>
+                  <p class="page-dish-desc">Coastal-style biryani with tiger prawns, coconut, and aromatic coastal spice blend.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 720</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">8</div>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-4" data-spread="4">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter V</div>
+              <h3 class="page-title">Sweet<br>Finale</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="gallery_food1_1773509607975.png" alt="Shahi Tukda"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Shahi Tukda</h4>
+                  <p class="page-dish-desc">Royal fried bread soaked in saffron rabri, garnished with silver leaf and pistachios.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 180</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">9</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">Mughal Sweets</div>
+              <h3 class="page-title">Royal<br>Mithai</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_dal_makhani_1773509531352.png" alt="Kulfi Falooda"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Kulfi Falooda</h4>
+                  <p class="page-dish-desc">Dense traditional ice cream with pistachio, served with rose-pink falooda and basil seeds.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 175</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">10</div>
+            </div>
+          </div>
+          <div class="book-spread" id="spread-5" data-spread="5">
+            <div class="book-page left-page">
+              <div class="page-chapter">Chapter VI</div>
+              <h3 class="page-title">Royal<br>Beverages</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="dish_paneer_tikka_1773509549049.png" alt="Saffron Lassi"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Royal Saffron Lassi</h4>
+                  <p class="page-dish-desc">Thick yoghurt swirled with Kashmiri saffron and rose water — the nectar of the Nawabs.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 120</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">11</div>
+            </div>
+            <div class="book-page right-page">
+              <div class="page-chapter">House Specials</div>
+              <h3 class="page-title">Artisan<br>Sherbets</h3>
+              <div class="page-divider">&#10022;</div>
+              <div class="page-dish">
+                <div class="page-dish-img-wrap"><img src="hero_bg_1773509474537.png" alt="Kesar Thandai"></div>
+                <div class="page-dish-info">
+                  <h4 class="page-dish-name">Kesar Thandai</h4>
+                  <p class="page-dish-desc">Chilled milk with saffron, almonds, rose petals &amp; fennel — a Holi festive favourite.</p>
+                  <div class="page-dish-meta"><span class="page-dish-price">&#8377; 110</span><span class="page-dish-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+                </div>
+              </div>
+              <div class="page-number">12</div>
+            </div>
+          </div>
+          <div class="book-cover back-cover" id="back-cover">
+            <div class="cover-inner back-cover-inner">
+              <div class="cover-ornament-top">&#10022; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#10022;</div>
+              <p class="back-quote">"Where Every Plate<br>Tells the Story<br>of a Dynasty"</p>
+              <div class="cover-rule"></div>
+              <p class="back-restaurant">Royal Dastarkhan</p>
+              <p class="back-address">Jubilee Hills &middot; Hyderabad &middot; Est. 1947</p>
+              <div class="cover-ornament-bottom">&#10022; &#9472;&#9472;&#9472;&#9472;&#9472;&#9472; &#10022;</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="book-ui-bar">
+        <div class="book-page-counter" id="book-page-counter">
+          <span id="book-page-label">The Royal Menu</span>
+        </div>
+        <div class="book-nav-hints">
+          <button class="book-nav-btn" id="book-prev-btn" aria-label="Previous page">&#8592; Prev</button>
+          <button class="book-nav-btn" id="book-next-btn" aria-label="Next page">Next &#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ REVIEWS ═══════════════ -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">What Guests Say</span>
+        <h2 class="section-title">Royal Testimonials</h2>
+        <div class="section-divider"><span>✦</span></div>
+      </div>
+
+      <div class="reviews-overall reveal">
+        <div class="overall-score">4.9</div>
+        <div class="overall-stars">★★★★★</div>
+        <div class="overall-count">Based on 2,400+ reviews</div>
+      </div>
+
+      <div class="reviews-slider-wrapper reveal">
+        <div class="reviews-slider" id="reviews-slider">
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The Dum Biryani transported me to another era. The aroma, the depth of flavour, the
+              perfectly cooked rice — I've eaten biryani across India and nothing comes close. Royal Dastarkhan is truly
+              in a league of its own."</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">AK</div>
+              <div class="reviewer-info">
+                <strong>Arjun Kapoor</strong>
+                <span>Food Journalist, Mumbai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The ambiance is breathtaking — feels like dining in a palace. The Kakori Kebabs
+              melted in my mouth and the service was impeccable. Every visit feels like a royal occasion. Highly
+              recommend for special celebrations."</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">SP</div>
+              <div class="reviewer-info">
+                <strong>Sunaina Pillai</strong>
+                <span>Wedding Planner, Hyderabad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"I've visited Hyderabad many times and Royal Dastarkhan is always my first stop.
+              Ustad Rahim's cooking is legendary. The Nizam's Grand Thali is worth every rupee — a culinary journey in
+              one sitting!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">RT</div>
+              <div class="reviewer-info">
+                <strong>Rahul Trivedi</strong>
+                <span>Travel Blogger, Delhi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Visited for my parents' anniversary dinner and the experience was beyond
+              expectations. Staff served us with royal hospitability, the food was extraordinary, and the atmosphere was
+              pure magic. 10/10 will come back again!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">NS</div>
+              <div class="reviewer-info">
+                <strong>Neha Sharma</strong>
+                <span>IT Professional, Bangalore</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"As a vegetarian, I was worried there wouldn't be enough options, but I was
+              delightfully wrong! The Shahi Paneer Tikka and Dal Makhani are the best I've ever had. Even the mocktails
+              were exceptional. Must visit!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">PM</div>
+              <div class="reviewer-info">
+                <strong>Priya Mehta</strong>
+                <span>Teacher, Pune</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Brought my international clients here and they were completely blown away. Royal
+              Dastarkhan showed them what Indian fine dining truly looks like. The presentation, flavours, and
+              hospitality are world-class. Truly India's finest!"</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">VR</div>
+              <div class="reviewer-info">
+                <strong>Vikram Rao</strong>
+                <span>Business Consultant, Hyderabad</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <button class="review-btn prev" id="review-prev" aria-label="Previous review">&#8592;</button>
+        <button class="review-btn next" id="review-next" aria-label="Next review">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ GALLERY ═══════════════ -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">A Visual Feast</span>
+        <h2 class="section-title">Gallery</h2>
+        <div class="section-divider"><span>✦</span></div>
+      </div>
+
+      <div class="gallery-masonry reveal">
+        <div class="gallery-item gallery-tall">
+          <img src="dining_atmosphere_1773509591384.png" alt="Royal Dining Room" />
+          <div class="gallery-overlay"><span>Royal Dining Room</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="dish_biryani_1773509492988.png" alt="Hyderabadi Dum Biryani" />
+          <div class="gallery-overlay"><span>Hyderabadi Biryani</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="dish_kebab_1773509510088.png" alt="Kakori Kebab" />
+          <div class="gallery-overlay"><span>Kakori Seekh Kebab</span></div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <img src="gallery_kitchen_1773509629142.png" alt="Kitchen" />
+          <div class="gallery-overlay"><span>The Royal Kitchen</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="dish_paneer_tikka_1773509549049.png" alt="Paneer Tikka" />
+          <div class="gallery-overlay"><span>Shahi Paneer Tikka</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="dish_dal_makhani_1773509531352.png" alt="Dal Makhani" />
+          <div class="gallery-overlay"><span>Ustad's Dal Makhani</span></div>
+        </div>
+        <div class="gallery-item gallery-tall">
+          <img src="gallery_food1_1773509607975.png" alt="Royal Thali" />
+          <div class="gallery-overlay"><span>Nizam's Grand Thali</span></div>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <img src="hero_bg_1773509474537.png" alt="Royal Feast" />
+          <div class="gallery-overlay"><span>The Royal Feast</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ RESERVATION SECTION ═══════════════ -->
+  <section id="reservation">
+    <div class="reservation-bg"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">Book Your Table</span>
+        <h2 class="section-title">Reserve a Table</h2>
+        <div class="section-divider"><span>✦</span></div>
+        <p class="section-subtitle">Experience the grandeur of Mughal dining. Reserve your royal seat today.</p>
+      </div>
+
+      <div class="reservation-card reveal">
+        <form class="reservation-form" id="reservation-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Full Name</label>
+              <input type="text" id="res-name" name="name" placeholder="Your Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone Number</label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-email">Email Address</label>
+              <input type="email" id="res-email" name="email" placeholder="your@email.com" required
+                autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="res-guests">Number of Guests</label>
+              <select id="res-guests" name="guests" required>
+                <option value="">Select Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7-10">7–10 Guests</option>
+                <option value="10+">10+ Guests (Private Dining)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="res-time">Preferred Time</label>
+              <select id="res-time" name="time" required>
+                <option value="">Select Time</option>
+                <option value="12:00">12:00 PM – Afternoon Delight</option>
+                <option value="13:00">1:00 PM – Royal Lunch</option>
+                <option value="19:00">7:00 PM – Golden Hour</option>
+                <option value="20:00">8:00 PM – Evening Feast</option>
+                <option value="21:00">9:00 PM – Candlelight Dinner</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="res-occasion">Special Occasion (Optional)</label>
+            <select id="res-occasion" name="occasion">
+              <option value="">No Special Occasion</option>
+              <option value="birthday">Birthday Celebration</option>
+              <option value="anniversary">Anniversary</option>
+              <option value="proposal">Proposal / Engagement</option>
+              <option value="business">Business Dinner</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="res-notes">Special Requests</label>
+            <textarea id="res-notes" name="notes" placeholder="Dietary requirements, seating preferences, decorations…"
+              rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="res-submit">
+            <span>Confirm Reservation</span>
+            <span class="btn-ornament">✦</span>
+          </button>
+        </form>
+        <div class="reservation-success" id="reservation-success">
+          <div class="success-icon">✦</div>
+          <h3>Reservation Confirmed!</h3>
+          <p>Your royal table has been reserved. We look forward to welcoming you to our palace. A confirmation will be
+            sent to your email shortly.</p>
+          <button class="btn btn-secondary"
+            onclick="document.getElementById('reservation-success').style.display='none'; document.getElementById('reservation-form').style.display='grid'">Make
+            Another Reservation</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ LOCATION SECTION ═══════════════ -->
+  <section id="location">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-pre">Find Us</span>
+        <h2 class="section-title">Our Location</h2>
+        <div class="section-divider"><span>✦</span></div>
+      </div>
+
+      <div class="location-grid reveal">
+        <div class="location-info">
+          <div class="location-detail">
+            <span class="loc-icon">📍</span>
+            <div>
+              <h4>Address</h4>
+              <p>Royal Dastarkhan, Plot 47, Jubilee Hills,<br />Hyderabad - 500033, Telangana, India</p>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="loc-icon">📞</span>
+            <div>
+              <h4>Reservations</h4>
+              <p>+91 40 4567 8900<br />+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="loc-icon">🕐</span>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Lunch: 12:00 PM – 3:30 PM<br />Dinner: 7:00 PM – 11:30 PM<br />Open all days including holidays</p>
+            </div>
+          </div>
+          <div class="location-detail">
+            <span class="loc-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>reservations@royaldastarkhan.com</p>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Jubilee+Hills+Hyderabad" target="_blank" rel="noopener"
+            class="btn btn-primary directions-btn">Get Directions 🗺️</a>
+        </div>
+        <div class="location-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.1736956285714!2d78.40939731531696!3d17.432090004975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90d5d20e31b7%3A0x3da3db649bcaaf86!2sJubilee%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1615000000000!5m2!1sen!2sin"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            title="Royal Dastarkhan Location"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer">
+    <div class="footer-pattern"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-ornament">✦</span>
+            <span>Royal Dastarkhan</span>
+            <span class="logo-ornament">✦</span>
+          </div>
+          <p>Where every plate tells the story of a dynasty. Bringing the grandeur of Mughal cuisine to your table since
+            1998.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-link">📸</a>
+            <a href="#" aria-label="Facebook" class="social-link">📘</a>
+            <a href="#" aria-label="Twitter" class="social-link">🐦</a>
+            <a href="#" aria-label="YouTube" class="social-link">🎬</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#dishes">Signature Dishes</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reserve Table</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <ul class="hours-list">
+            <li><span>Mon – Fri</span> <span class="gold">12 PM – 11:30 PM</span></li>
+            <li><span>Saturday</span> <span class="gold">11 AM – 12 AM</span></li>
+            <li><span>Sunday</span> <span class="gold">11 AM – 11:30 PM</span></li>
+            <li><span>Holidays</span> <span class="gold">Open</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="contact-list">
+            <li>📍 Plot 47, Jubilee Hills, Hyderabad</li>
+            <li>📞 +91 40 4567 8900</li>
+            <li>✉️ reservations@royaldastarkhan.com</li>
+          </ul>
+          <div class="footer-badges">
+            <span class="badge">🏆 Award Winner 2023</span>
+            <span class="badge">⭐ 4.9 Stars · 2400+ Reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Royal Dastarkhan. All Rights Reserved. Crafted with ♥ in Hyderabad.</p>
+        <p class="footer-sub">Privacy Policy · Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="Gallery image" id="lightbox-img" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
